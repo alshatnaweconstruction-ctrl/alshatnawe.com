@@ -3831,4 +3831,65 @@ Some photos are AI-generated illustrations.</description>
     </attrs>
     <geometry />
   </list-item>
+<list-item>
+    <last_update>2026-11-22 22:00:00</last_update>
+    <external_id>ERAD-ETICS</external_id>
+    <status>active</status>
+    <rubric>3026</rubric>
+    <district>5713</district>
+    <title>ETICS external wall system with EPS boards and finishing render</title>
+    <description>Τα δωμάτια με εξωτερικούς τοίχους ζεσταίνονται πολύ το καλοκαίρι και κρυώνουν τον χειμώνα, και στις γωνίες τους εμφανίζεται συχνά υγρασία από συμπύκνωση.
+
+Το σύστημα ETICS τοποθετείται στην εξωτερική πλευρά του τοίχου και δημιουργεί συνεχή στρώση μόνωσης γύρω από το σπίτι.
+
+Τι περιλαμβάνει:
+- πλάκες EPS κολλημένες και στερεωμένες με βύσματα,
+- βασικό επίχρισμα με ενσωματωμένο πλέγμα οπλισμού,
+- τελικό επίχρισμα στο χρώμα της επιλογής σας.
+
+Η σκαλωσιά και οι επισκευές ρωγμών ή σοβάδων δεν περιλαμβάνονται και καθορίζονται μετά την αυτοψία, μαζί με τις λεπτομέρειες γύρω από παράθυρα και γωνίες, σε γραπτό εύρος εργασιών.
+
+Στείλτε φωτογραφίες του χώρου μέσω της συνομιλίας.
+
+Ορισμένες προσφορές μπορεί να προέρχονται από συνεργαζόμενο εργολάβο· αυτό αναγράφεται καθαρά στην προσφορά.
+
+Ορισμένες φωτογραφίες είναι ενδεικτικές εικόνες από τεχνητή νοημοσύνη.
+
+ENGLISH
+
+Rooms with outside walls get very hot in summer and cold in winter, and damp from condensation often shows in their corners.
+
+An ETICS system is fixed to the outside face of the wall and forms a continuous insulation layer around the house.
+
+What is included:
+- EPS boards bonded and secured with dowels,
+- a base coat with embedded reinforcing mesh,
+- a finishing render in the colour you choose.
+
+Scaffolding and repairs to cracks or old render are not included; they are set after a site visit, together with the details around windows and corners, in a written scope.
+
+Send photos of the area through the chat.
+
+Some proposals may come from an affiliated contractor; this is stated clearly on the proposal.
+
+Some photos are AI-generated illustrations.</description>
+    <price>40.00</price>
+    <negotiable_price>1</negotiable_price>
+    <exchange>0</exchange>
+    <phone_hide>0</phone_hide>
+    <chosen_phone>+35795553931</chosen_phone>
+    <whatsapp>+35795553931</whatsapp>
+    <disallow_chat>0</disallow_chat>
+    <images>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/etics/pl_cover_1135b265a938.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/etics/pl_cover_93ab99a15f4c.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/etics/pl_cover_5a628d62024d.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/etics/pl_context_040f96bb07e1.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/etics/pl_detail_9f6007c1a7bf.jpg</list-item>
+    </images>
+    <attrs>
+      <language>10,20</language>
+    </attrs>
+    <geometry />
+  </list-item>
 </root>
