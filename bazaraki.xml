@@ -433,63 +433,6 @@ Send us a few photos of the mouldy areas and tell us how many rooms are affected
     <geometry />
   </list-item>
 <list-item>
-    <last_update>2026-11-10 14:33:12</last_update>
-    <external_id>AS-ROOF-INSULATION</external_id>
-    <status>remove</status>
-    <rubric>3026</rubric>
-    <district>5713</district>
-    <title>Flat roof thermal insulation with insulation boards</title>
-    <description>Θερμομόνωση επίπεδης ταράτσας στην Κύπρο: περιγράψτε την ταράτσα μία φορά και συγκρίνετε γραπτές προσφορές.
-
-Τιμή από: €30,00 ανά m² + ΦΠΑ. Ο ΦΠΑ είναι 19% (€5,70, σύνολο €35,70 ανά m²) ή 5% στο μέρος που πληροί τις προϋποθέσεις για ανακαίνιση ιδιωτικής κατοικίας με τουλάχιστον 3 έτη από την πρώτη κατοίκηση, σύμφωνα με τον νόμο για τον ΦΠΑ (ισχύουν προϋποθέσεις για το μερίδιο των υλικών). Η γραπτή προσφορά δείχνει τον διαχωρισμό.
-Σημείωση τιμής: ενδεικτική τιμή· η τελική τιμή δίνεται σε γραπτή προσφορά.
-Η τιμή είναι ανά τετραγωνικό μέτρο, για καθαρισμό της επιφάνειας, προμήθεια και τοποθέτηση θερμομονωτικών πλακών και προστατευτική στρώση τσιμεντοκονίας από πάνω, σε επίπεδες ταράτσες πάνω από ένα ελάχιστο εμβαδόν. Η υπάρχουσα στεγάνωση εξετάζεται πρώτα· νέα μεμβράνη, επισκευές και συστήματα ανεστραμμένης ταράτσας κοστολογούνται χωριστά.
-
-Τι να μας στείλετε:
-- Το εμβαδόν της ταράτσας σε m², ή το μήκος και το πλάτος της.
-- Φωτογραφίες ολόκληρης της ταράτσας, των στηθαίων της, των υδρορροών και τυχόν εξοπλισμού (ηλιακός, κλιματιστικά) που βρίσκεται πάνω της.
-- Την ηλικία της υπάρχουσας στεγάνωσης και τυχόν σημάδια διαρροής στους χώρους από κάτω.
-Κάθε γραπτή προσφορά αναφέρει τον τύπο και το πάχος των πλακών και την προστατευτική στρώση, με ποσό χωρίς ΦΠΑ, ΦΠΑ και τελικό σύνολο. Τις συγκρίνετε και επιλέγετε μία, ζητάτε αλλαγές ή τις απορρίπτετε όλες.
-
-Οι φωτογραφίες είναι ενδεικτικές και δείχνουν παραδείγματα αυτού του είδους εργασιών.
-
-ENGLISH
-
-Flat roof thermal insulation in Cyprus: describe the roof once and compare written proposals.
-
-Price from: €30.00 per m² + VAT. VAT is 19% (€5.70, total €35.70 per m²), or 5% on the part that qualifies for renovation of a private home first occupied at least three years ago, subject to the conditions of the VAT law (conditions on the share of materials apply). The written proposal shows the split.
-Price note: indicative price; the final price is given in a written quote.
-The price is per square metre, for cleaning the surface, supplying and laying insulation boards and a protective cement screed over them, on flat roofs above a minimum size. The existing waterproofing is looked at first; a new membrane, repairs and inverted roof systems are priced separately.
-
-What to send:
-- The roof area in m², or its length and width.
-- Photos of the whole roof, its parapets, the drains and any equipment (solar heater, air conditioners) on it.
-- The age of the existing waterproofing and any signs of leaks in the rooms below.
-Each written proposal names the board type and thickness and the protective layer, with net, VAT and gross. Compare them and choose one, ask for changes, or decline all.
-
-Примечание о цене: цена ориентировочная; окончательная цена указывается в письменном предложении.
-
-The photos are illustrative examples of this type of work.</description>
-    <price>30.00</price>
-    <negotiable_price>1</negotiable_price>
-    <exchange>0</exchange>
-    <phone_hide>0</phone_hide>
-    <chosen_phone>+35795553931</chosen_phone>
-    <whatsapp>+35795553931</whatsapp>
-    <disallow_chat>0</disallow_chat>
-    <images>
-      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/roof-insulation/pl_cover_4bc908612370.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/roof-insulation/pl_context_5eddf07b41e2.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/roof-insulation/pl_detail_9159fb66a5cf.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/roof-insulation/pl_process_1ad4c40277a6.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/roof-insulation/pl_process_cf26dbab893b.jpg</list-item>
-    </images>
-    <attrs>
-      <language>10,20</language>
-    </attrs>
-    <geometry />
-  </list-item>
-<list-item>
     <last_update>2026-11-10 15:23:10</last_update>
     <external_id>AS-WINDOWS</external_id>
     <status>remove</status>
