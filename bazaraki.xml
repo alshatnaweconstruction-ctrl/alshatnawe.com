@@ -2580,4 +2580,65 @@ Some photos are AI-generated illustrations.</description>
     </attrs>
     <geometry />
   </list-item>
+<list-item>
+    <last_update>2026-11-22 22:00:00</last_update>
+    <external_id>ERAD-SEPTIC-TANK</external_id>
+    <status>active</status>
+    <rubric>3030</rubric>
+    <district>5713</district>
+    <title>Septic tank and soakaway for houses without mains sewer</title>
+    <description>Σε σπίτια χωρίς σύνδεση με το αποχετευτικό δίκτυο, ένας παλιός ή μικρός βόθρος γεμίζει γρήγορα, μυρίζει και οι αποχετεύσεις αδειάζουν αργά.
+
+Ένα νέο σύστημα με προκατασκευασμένη σηπτική δεξαμενή και απορροφητικό λάκκο αντιμετωπίζει το πρόβλημα από τη ρίζα του.
+
+Τι περιλαμβάνει:
+- εκσκαφή για τη δεξαμενή και τον απορροφητικό λάκκο,
+- τοποθέτηση της προκατασκευασμένης σηπτικής δεξαμενής,
+- σύνδεση με την αποχέτευση του σπιτιού και επανεπίχωση.
+
+Η υγειονομική άδεια και η μελέτη γίνονται ξεχωριστά, όπως και η θραύση βράχου αν βρεθεί κατά την εκσκαφή. Μετά την αυτοψία λαμβάνετε γραπτό εύρος εργασιών.
+
+Στείλτε φωτογραφίες του χώρου μέσω της συνομιλίας.
+
+Ορισμένες προσφορές μπορεί να προέρχονται από συνεργαζόμενο εργολάβο· αυτό αναγράφεται καθαρά στην προσφορά.
+
+Ορισμένες φωτογραφίες είναι ενδεικτικές εικόνες από τεχνητή νοημοσύνη.
+
+ENGLISH
+
+In houses without a mains sewer connection, an old or small cesspit fills up quickly, smells and slows the drains.
+
+A new system with a prefabricated septic tank and a soakaway pit deals with the problem at its source.
+
+What is included:
+- excavation for the tank and the soakaway pit,
+- placing the prefabricated septic tank,
+- connection to the house drainage and backfilling.
+
+The sanitary permit and design are separate, as is rock breaking if rock is found while digging. After a site visit you receive a written scope of works.
+
+Send photos of the area through the chat.
+
+Some proposals may come from an affiliated contractor; this is stated clearly on the proposal.
+
+Some photos are AI-generated illustrations.</description>
+    <price>3800.00</price>
+    <negotiable_price>1</negotiable_price>
+    <exchange>0</exchange>
+    <phone_hide>0</phone_hide>
+    <chosen_phone>+35795553931</chosen_phone>
+    <whatsapp>+35795553931</whatsapp>
+    <disallow_chat>0</disallow_chat>
+    <images>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/septic-tank-and-soakaway/pl_cover_e61a3c52135e.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/septic-tank-and-soakaway/pl_cover_0b6a558354e7.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/septic-tank-and-soakaway/pl_context_f5ea99a2e689.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/septic-tank-and-soakaway/pl_process_2703d6fd0f64.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/septic-tank-and-soakaway/pl_detail_e6bcae823f61.jpg</list-item>
+    </images>
+    <attrs>
+      <language>10,20</language>
+    </attrs>
+    <geometry />
+  </list-item>
 </root>
