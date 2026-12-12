@@ -1511,37 +1511,47 @@ Some photos are AI-generated illustrations.</description>
     <geometry />
   </list-item>
 <list-item>
-    <last_update>2026-12-11 22:03:57</last_update>
+    <last_update>2026-12-12 14:13:24</last_update>
     <external_id>ERAD-PAINTING</external_id>
     <status>active</status>
     <rubric>312</rubric>
     <district>5713</district>
-    <title>Interior wall and ceiling painting with primer and finish coats</title>
-    <description>Βαφή εσωτερικών χώρων στην Κύπρο: περιγράψτε τους χώρους μία φορά και συγκρίνετε γραπτές προσφορές.
+    <title>Interior and exterior painting for homes and rental flats</title>
+    <description>Ξεφτισμένοι τοίχοι, σημάδια από παλιά υγρασία και ξεθωριασμένες εξωτερικές όψεις κάνουν ένα σπίτι ή ένα διαμέρισμα προς ενοικίαση να δείχνει παραμελημένο.
 
-Τι να μας στείλετε:
-- Φωτογραφίες των χώρων.
-- Εμβαδόν τοίχων ή αριθμό δωματίων.
-- Αν χρειάζεται στόκωμα ή αντιμουχλική βαφή.
-- Χρώμα ή χρωματολόγιο αν έχετε επιλέξει.
+Οι τοίχοι βάφονται μετά από σωστή προετοιμασία, ώστε το χρώμα να δένει με την επιφάνεια: εσωτερικοί χώροι, εξωτερικές όψεις και διαμερίσματα που ετοιμάζονται για νέο ενοικιαστή ή επισκέπτη.
+
+Τι περιλαμβάνει:
+- προστασία δαπέδων και επίπλων, καθάρισμα και στόκωμα μικρών φθορών,
+- αστάρι κατάλληλο για κάθε επιφάνεια,
+- δύο χέρια τελικού χρώματος· στις εξωτερικές όψεις ελαστομερές χρώμα που γεφυρώνει τριχοειδείς ρωγμές.
+
+Ρωγμές που κινούνται, σαθροί σοβάδες, υγρασία και σκαλωσιά για ψηλά σημεία δεν περιλαμβάνονται και κοστολογούνται χωριστά. Μετά την αυτοψία λαμβάνετε γραπτό εύρος εργασιών.
+
+Στείλτε φωτογραφίες των χώρων μέσω της συνομιλίας.
 
 Ορισμένες προσφορές μπορεί να προέρχονται από συνεργαζόμενο εργολάβο· αυτό αναγράφεται καθαρά στην προσφορά.
 
-Οι φωτογραφίες είναι ενδεικτικές και δείχνουν παραδείγματα αυτού του είδους εργασιών.
+Ορισμένες φωτογραφίες είναι ενδεικτικές εικόνες από τεχνητή νοημοσύνη.
 
 ENGLISH
 
-Interior painting in Cyprus: describe the spaces once and compare written proposals.
+Peeling walls, marks left by old damp and faded outside walls make a home or a rental flat look neglected.
 
-What to send:
-- Photos of the spaces.
-- Wall area or number of rooms.
-- Whether filling and anti-mould coating are needed.
-- Colour or colour chart if already chosen.
+Walls are painted after proper preparation, so the paint bonds to the surface: interiors, outside walls, and flats being made ready for a new tenant or guest.
+
+What is included:
+- protection of floors and furniture, cleaning and filling of small defects,
+- a primer suited to each surface,
+- two finish coats; on outside walls an elastomeric paint that bridges hairline cracks.
+
+Moving cracks, loose render, damp and scaffolding for high areas are not included and are priced separately. After the site visit you receive a written scope of works.
+
+Send photos of the rooms through the chat.
 
 Some proposals may come from an affiliated contractor; this is stated clearly on the proposal.
 
-The photos are illustrative examples of this type of work.</description>
+Some photos are AI-generated illustrations.</description>
     <price>9.00</price>
     <negotiable_price>1</negotiable_price>
     <exchange>0</exchange>
@@ -1550,9 +1560,9 @@ The photos are illustrative examples of this type of work.</description>
     <whatsapp>+35795553931</whatsapp>
     <disallow_chat>0</disallow_chat>
     <images>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/painting/pl_context_d5e61e986f20.jpg</list-item>
       <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/painting/pexels_7218579.jpg</list-item>
       <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/painting/unsplash_rMVjOX8nm2U.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/painting/pexels_5583126.jpg</list-item>
       <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/painting/pexels_5691694.jpg</list-item>
       <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/painting/pexels_8239800.jpg</list-item>
     </images>
