@@ -2702,4 +2702,65 @@ Some photos are AI-generated illustrations.</description>
     </attrs>
     <geometry />
   </list-item>
+<list-item>
+    <last_update>2026-11-22 22:00:00</last_update>
+    <external_id>ERAD-SOLAR-WATER-HEATER</external_id>
+    <status>active</status>
+    <rubric>3025</rubric>
+    <district>5713</district>
+    <title>Solar water heater replacement with removal of the old unit</title>
+    <description>Ο παλιός ηλιακός θερμοσίφωνας με σκουριά ή διαρροές δίνει χλιαρό νερό και συχνά στάζει στην ταράτσα.
+
+Η αντικατάσταση με νέο σύστημα επαναφέρει το ζεστό νερό από τον ήλιο για όλο το σπίτι.
+
+Τι περιλαμβάνει:
+- αποξήλωση και απομάκρυνση του παλιού συστήματος,
+- τοποθέτηση νέου ηλιακού συστήματος με πάνελ και δεξαμενή,
+- σύνδεση στις υπάρχουσες σωληνώσεις και δοκιμή λειτουργίας.
+
+Επισκευές στην ταράτσα και νέες σωληνώσεις δεν περιλαμβάνονται και αναγράφονται χωριστά αν χρειαστούν. Μετά την αυτοψία λαμβάνετε γραπτή πρόταση.
+
+Στείλτε φωτογραφίες του χώρου μέσω της συνομιλίας.
+
+Ορισμένες προσφορές μπορεί να προέρχονται από συνεργαζόμενο εργολάβο· αυτό αναγράφεται καθαρά στην προσφορά.
+
+Ορισμένες φωτογραφίες είναι ενδεικτικές εικόνες από τεχνητή νοημοσύνη.
+
+ENGLISH
+
+An old solar water heater with rust or leaks gives lukewarm water and often drips onto the roof.
+
+Replacing it with a new system brings back hot water from the sun for the whole house.
+
+What is included:
+- removal and disposal of the old system,
+- fitting a new solar system with panel and tank,
+- connection to the existing pipes and a working test.
+
+Roof repairs and new pipe runs are not included and are listed separately if needed. After a site visit you receive a written proposal.
+
+Send photos of the area through the chat.
+
+Some proposals may come from an affiliated contractor; this is stated clearly on the proposal.
+
+Some photos are AI-generated illustrations.</description>
+    <price>1320.00</price>
+    <negotiable_price>1</negotiable_price>
+    <exchange>0</exchange>
+    <phone_hide>0</phone_hide>
+    <chosen_phone>+35795553931</chosen_phone>
+    <whatsapp>+35795553931</whatsapp>
+    <disallow_chat>0</disallow_chat>
+    <images>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/solar-water-heater-replacement/pl_cover_de6ad9c59b8b.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/solar-water-heater-replacement/pl_cover_45776879b4b0.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/solar-water-heater-replacement/pl_context_8c711a358d60.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/solar-water-heater-replacement/pl_process_b17ffb6c64d7.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/solar-water-heater-replacement/pl_detail_1e76812760d3.jpg</list-item>
+    </images>
+    <attrs>
+      <language>10,20</language>
+    </attrs>
+    <geometry />
+  </list-item>
 </root>
