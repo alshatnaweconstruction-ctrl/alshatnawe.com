@@ -3255,4 +3255,63 @@ Some photos are AI-generated illustrations.</description>
     </attrs>
     <geometry />
   </list-item>
+<list-item>
+    <last_update>2026-12-13 16:08:05</last_update>
+    <external_id>ERAD-CCTV-DRAIN</external_id>
+    <status>active</status>
+    <rubric>3030</rubric>
+    <district>5713</district>
+    <title>Drain camera survey with a written report</title>
+    <description>Αποχέτευση που φράζει ξανά και ξανά, οσμές στην αυλή και νερό που αργεί να φύγει δείχνουν συνήθως ρίζες, σπασμένο σωλήνα ή λάθος κλίση κάπου κάτω από το έδαφος.
+
+Μια κάμερα μέσα στον σωλήνα δείχνει πού είναι το πρόβλημα πριν σκάψει κανείς.
+
+Τι περιλαμβάνει:
+- άνοιγμα των φρεατίων και καθαρισμό του σημείου εισόδου της κάμερας,
+- πέρασμα της κάμερας στο δίκτυο και εντοπισμό του σημείου του προβλήματος από την επιφάνεια,
+- βίντεο της επιθεώρησης και γραπτή αναφορά με τα ευρήματα και την προτεινόμενη λύση.
+
+Ξεβούλωμα με πίεση, εκσκαφή και επισκευή του σωλήνα δεν περιλαμβάνονται και κοστολογούνται χωριστά. Μετά την επιθεώρηση λαμβάνετε γραπτό εύρος εργασιών για την επισκευή.
+
+Στείλτε φωτογραφίες των φρεατίων και του σημείου που φράζει μέσω της συνομιλίας.
+
+Ορισμένες προσφορές μπορεί να προέρχονται από συνεργαζόμενο εργολάβο· αυτό αναγράφεται καθαρά στην προσφορά.
+
+Ορισμένες φωτογραφίες είναι ενδεικτικές εικόνες από τεχνητή νοημοσύνη.
+
+A drain that blocks again and again, smells in the yard and water that is slow to clear usually point to roots, a broken pipe or a wrong fall somewhere underground.
+
+A camera inside the pipe shows where the problem is before anyone digs.
+
+What is included:
+- opening the chambers and clearing the camera entry point,
+- running the camera through the network and marking the problem spot from the surface,
+- a video of the survey and a written report with the findings and the proposed fix.
+
+Pressure jetting, excavation and pipe repair are not included and are priced separately. After the survey you receive a written scope of works for the repair.
+
+Send photos of the chambers and the point that blocks through the chat.
+
+Some proposals may come from an affiliated contractor; this is stated clearly on the proposal.
+
+Some photos are AI-generated illustrations.</description>
+    <price>455.00</price>
+    <negotiable_price>1</negotiable_price>
+    <exchange>0</exchange>
+    <phone_hide>0</phone_hide>
+    <chosen_phone>+35795553931</chosen_phone>
+    <whatsapp>+35795553931</whatsapp>
+    <disallow_chat>0</disallow_chat>
+    <images>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/cctv-drain-survey/pl_cover_ddb0d2fd8757.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/cctv-drain-survey/pl_process_525fe92fd6ec.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/cctv-drain-survey/pl_context_729fdaf8ae85.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/cctv-drain-survey/pl_context_71e7df2a7ae7.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/cctv-drain-survey/pl_cover_56e350a24571.jpg</list-item>
+    </images>
+    <attrs>
+      <language>10,20</language>
+    </attrs>
+    <geometry />
+  </list-item>
 </root>
