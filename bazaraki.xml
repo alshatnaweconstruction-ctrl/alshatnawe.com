@@ -3314,4 +3314,63 @@ Some photos are AI-generated illustrations.</description>
     </attrs>
     <geometry />
   </list-item>
+<list-item>
+    <last_update>2026-12-13 19:02:20</last_update>
+    <external_id>ERAD-SNAGGING</external_id>
+    <status>active</status>
+    <rubric>317</rubric>
+    <district>5713</district>
+    <title>Snagging inspection before you take over a new home</title>
+    <description>Πλακάκια που ακούγονται κούφια, πόρτες που δεν κλείνουν σωστά, ρωγμές στον σοβά και αποχετεύσεις χωρίς σωστή κλίση εντοπίζονται συχνά μόνο αφού μπείτε στο σπίτι.
+
+Ένας έλεγχος πριν την παραλαβή καταγράφει τα ελαττώματα όσο ο κατασκευαστής είναι ακόμη υπεύθυνος να τα διορθώσει.
+
+Τι περιλαμβάνει:
+- επίσκεψη σε κάθε χώρο με έλεγχο τοίχων, δαπέδων, πλακιδίων, κουφωμάτων και υγρών χώρων,
+- έλεγχο βρυσών, αποχετεύσεων, πριζών και φωτισμού σε λειτουργία,
+- γραπτή λίστα ελαττωμάτων με φωτογραφίες, χωρισμένη ανά χώρο.
+
+Δοκιμές εργαστηρίου, άνοιγμα τοίχων ή δαπέδων και η επίβλεψη των διορθώσεων δεν περιλαμβάνονται και κοστολογούνται χωριστά. Ο έλεγχος είναι οπτικός και λειτουργικός, όχι στατική μελέτη.
+
+Στείλτε την κάτοψη ή φωτογραφίες του σπιτιού μέσω της συνομιλίας.
+
+Ορισμένες προσφορές μπορεί να προέρχονται από συνεργαζόμενο εργολάβο· αυτό αναγράφεται καθαρά στην προσφορά.
+
+Ορισμένες φωτογραφίες είναι ενδεικτικές εικόνες από τεχνητή νοημοσύνη.
+
+Hollow-sounding tiles, doors that do not close properly, cracks in the plaster and waste pipes without the right fall are often found only after you move in.
+
+An inspection before handover records the defects while the builder is still responsible for fixing them.
+
+What is included:
+- a walk through every room checking walls, floors, tiles, frames and wet areas,
+- running checks of taps, waste pipes, sockets and lighting,
+- a written defect list with photos, grouped by room.
+
+Laboratory tests, opening up walls or floors and supervising the repairs are not included and are priced separately. The inspection is visual and functional, not a structural survey.
+
+Send the floor plan or photos of the home through the chat.
+
+Some proposals may come from an affiliated contractor; this is stated clearly on the proposal.
+
+Some photos are AI-generated illustrations.</description>
+    <price>260.00</price>
+    <negotiable_price>1</negotiable_price>
+    <exchange>0</exchange>
+    <phone_hide>0</phone_hide>
+    <chosen_phone>+35795553931</chosen_phone>
+    <whatsapp>+35795553931</whatsapp>
+    <disallow_chat>0</disallow_chat>
+    <images>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/snagging-inspection-of-a/pl_cover_f1435ccf0c1e.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/snagging-inspection-of-a/pl_detail_2b74d381c5f2.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/snagging-inspection-of-a/pl_process_2600d44e19d5.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/snagging-inspection-of-a/pl_cover_9cf8fa412a2f.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/snagging-inspection-of-a/pl_cover_edd2ce6b48d2.jpg</list-item>
+    </images>
+    <attrs>
+      <language>10,20</language>
+    </attrs>
+    <geometry />
+  </list-item>
 </root>
