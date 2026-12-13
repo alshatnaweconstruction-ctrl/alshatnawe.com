@@ -3137,4 +3137,63 @@ Some photos are AI-generated illustrations.</description>
     </attrs>
     <geometry />
   </list-item>
+<list-item>
+    <last_update>2026-12-13 13:28:37</last_update>
+    <external_id>ERAD-SEWER-CONNECTION</external_id>
+    <status>active</status>
+    <rubric>3030</rubric>
+    <district>5713</district>
+    <title>House connection to the public sewer network</title>
+    <description>Όταν το δημόσιο δίκτυο φτάσει στον δρόμο, ο σηπτικός και ο απορροφητικός λάκκος συνήθως πρέπει να αντικατασταθούν από σύνδεση του σπιτιού με το δίκτυο.
+
+Μια σωστή σύνδεση με κλίση και φρεάτιο επίσκεψης απομακρύνει τα λύματα χωρίς οσμές και επιτρέπει καθαρισμό χωρίς νέα εκσκαφή.
+
+Τι περιλαμβάνει:
+- εντοπισμό της εξόδου του σπιτιού και του σημείου σύνδεσης στο όριο του οικοπέδου,
+- εκσκαφή τάφρου, τοποθέτηση σωλήνα με τη σωστή κλίση και φρεάτιο επίσκεψης,
+- σύνδεση, δοκιμή ροής, επίχωση και αποκατάσταση της επιφάνειας.
+
+Τα τέλη και οι άδειες της τοπικής αρχής αποχέτευσης, η κατάργηση του σηπτικού και εργασίες σε βράχο δεν περιλαμβάνονται και κοστολογούνται χωριστά. Μετά την αυτοψία λαμβάνετε γραπτό εύρος εργασιών.
+
+Στείλτε φωτογραφίες της αυλής και του σημείου εξόδου των σωλήνων μέσω της συνομιλίας.
+
+Ορισμένες προσφορές μπορεί να προέρχονται από συνεργαζόμενο εργολάβο· αυτό αναγράφεται καθαρά στην προσφορά.
+
+Ορισμένες φωτογραφίες είναι ενδεικτικές εικόνες από τεχνητή νοημοσύνη.
+
+When the public sewer reaches the street, the septic tank and soakaway usually have to be replaced by a connection from the house to the network.
+
+A correct connection laid to a fall with an inspection chamber carries the waste away without smells and allows cleaning without digging again.
+
+What is included:
+- locating the house outlet and the connection point at the plot boundary,
+- digging the trench, laying the pipe to the right fall and building an inspection chamber,
+- the connection, a flow test, backfill and reinstatement of the surface.
+
+Fees and permits of the local sewerage authority, closing the septic tank and work in rock are not included and are priced separately. After the site visit you receive a written scope of works.
+
+Send photos of the yard and the point where the pipes leave the house through the chat.
+
+Some proposals may come from an affiliated contractor; this is stated clearly on the proposal.
+
+Some photos are AI-generated illustrations.</description>
+    <price>1160.00</price>
+    <negotiable_price>1</negotiable_price>
+    <exchange>0</exchange>
+    <phone_hide>0</phone_hide>
+    <chosen_phone>+35795553931</chosen_phone>
+    <whatsapp>+35795553931</whatsapp>
+    <disallow_chat>0</disallow_chat>
+    <images>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/house-connection-to-the/pl_cover_ff8077783be0.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/house-connection-to-the/pl_detail_364770f9e283.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/house-connection-to-the/pl_context_c3c6f3309a08.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/house-connection-to-the/pl_cover_628bf4dc03ce.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/house-connection-to-the/pl_cover_697a8f283bdd.jpg</list-item>
+    </images>
+    <attrs>
+      <language>10,20</language>
+    </attrs>
+    <geometry />
+  </list-item>
 </root>
