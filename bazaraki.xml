@@ -922,7 +922,7 @@ The photos are AI-generated illustrations, not completed projects of ours.</desc
     <geometry />
   </list-item>
 <list-item>
-    <last_update>2026-12-11 19:04:19</last_update>
+    <last_update>2026-12-27 09:14:26</last_update>
     <external_id>ERAD-STRUCTURAL-FRAME</external_id>
     <status>active</status>
     <rubric>3024</rubric>
@@ -938,8 +938,6 @@ The photos are AI-generated illustrations, not completed projects of ours.</desc
 - Την ημερομηνία έναρξης και αν τα υλικά έχουν ήδη παραγγελθεί.
 Οι εργολάβοι καλούνται να αναφέρουν χωριστά ξυλότυπους, οπλισμό και σκυροδέτηση για κάθε όροφο, με ποσό χωρίς ΦΠΑ, ΦΠΑ και σύνολο με ΦΠΑ. Επιλέγετε μία προσφορά, ζητάτε αλλαγές ή τις απορρίπτετε όλες.
 
-Ορισμένες προσφορές μπορεί να προέρχονται από συνεργαζόμενο εργολάβο· αυτό αναγράφεται καθαρά στην προσφορά.
-
 Ορισμένες φωτογραφίες είναι ενδεικτικές εικόνες από τεχνητή νοημοσύνη.
 
 ENGLISH
@@ -953,8 +951,6 @@ Before you ask, have ready:
 - The number of floors and the area of each.
 - The start date, and whether the materials are already ordered.
 Contractors are asked to list formwork, reinforcement and casting for each floor, with net, VAT and gross. You choose a proposal, ask for changes, or decline them all.
-
-Some proposals may come from an affiliated contractor; this is stated clearly on the proposal.
 
 Some photos are AI-generated illustrations.</description>
     <price>280.00</price>
