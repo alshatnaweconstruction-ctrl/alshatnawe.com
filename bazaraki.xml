@@ -3177,4 +3177,59 @@ Some photos are AI-generated illustrations.</description>
     </attrs>
     <geometry />
   </list-item>
+<list-item>
+    <last_update>2026-11-22 22:00:00</last_update>
+    <external_id>ERAD-FULL-DEMOLITION</external_id>
+    <status>active</status>
+    <rubric>3024</rubric>
+    <district>5713</district>
+    <title>Demolition of single-storey buildings, sheds and extensions</title>
+    <description>Μια παλιά αποθήκη, ένα ετοιμόρροπο ισόγειο ή μια πρόχειρη προσθήκη πιάνουν χώρο που θέλετε για νέα κατασκευή, αυλή ή στάθμευση.
+
+Τι περιλαμβάνει:
+- αυτοψία, έλεγχο για παροχές (ρεύμα, νερό) και για υλικά που χρειάζονται ειδικό χειρισμό, όπως φύλλα αμιαντοτσιμέντου,
+- μηχανική κατεδάφιση με εκσκαφέα και χειρωνακτική εργασία όπου το μηχάνημα δεν φτάνει,
+- διαλογή μπετόν, σίδερου και ξύλου, φόρτωση και μεταφορά σε χώρο διάθεσης,
+- ισοπέδωση του χώρου στο τέλος.
+
+Η άδεια κατεδάφισης από την αρμόδια αρχή, η αποσύνδεση παροχών από τους παρόχους και η αφαίρεση αμιάντου από άλλο συνεργείο δεν περιλαμβάνονται και κανονίζονται χωριστά. Αν χρειάζεστε μόνο να φύγουν μπάζα από δικές σας εργασίες, δείτε την αγγελία αποκομιδής μπαζών. Μετά την αυτοψία λαμβάνετε γραπτό εύρος εργασιών.
+
+Στείλτε φωτογραφίες του κτίσματος και της πρόσβασης από τον δρόμο μέσω της συνομιλίας.
+
+Ορισμένες φωτογραφίες είναι ενδεικτικές εικόνες από τεχνητή νοημοσύνη.
+
+ENGLISH
+
+An old shed, an unsafe ground-floor building or a makeshift extension takes up space you want for a new build, a yard or parking.
+
+What is included:
+- a site visit, checking for live services (power, water) and for materials that need special handling, such as asbestos-cement sheets,
+- machine demolition with an excavator, and hand work where the machine cannot reach,
+- sorting concrete, steel and timber, loading and transport to a disposal site,
+- levelling the plot at the end.
+
+The demolition permit from the authority, disconnection of services by the providers and asbestos removal by a separate crew are not included and are arranged separately. If you only need waste from your own works taken away, see the rubble removal ad. After the site visit you receive a written scope of works.
+
+Send photos of the building and of the access from the road through the chat.
+
+Some photos are AI-generated illustrations.</description>
+    <price>43.00</price>
+    <negotiable_price>1</negotiable_price>
+    <exchange>0</exchange>
+    <phone_hide>0</phone_hide>
+    <chosen_phone>+35795553931</chosen_phone>
+    <whatsapp>+35795553931</whatsapp>
+    <disallow_chat>0</disallow_chat>
+    <images>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/full-demolition-of-an/pl_cover_9897b4eda976.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/full-demolition-of-an/pl_process_622ffbd01fc0.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/full-demolition-of-an/pl_cover_ae8ffa7bd279.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/full-demolition-of-an/pl_detail_3c39fb605556.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/full-demolition-of-an/pl_detail_43afbb9ec862.jpg</list-item>
+    </images>
+    <attrs>
+      <language>10,20</language>
+    </attrs>
+    <geometry />
+  </list-item>
 </root>
