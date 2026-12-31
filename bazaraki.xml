@@ -3232,4 +3232,57 @@ Some photos are AI-generated illustrations.</description>
     </attrs>
     <geometry />
   </list-item>
+<list-item>
+    <last_update>2026-11-22 22:00:00</last_update>
+    <external_id>ERAD-RUBBLE-REMOVAL</external_id>
+    <status>active</status>
+    <rubric>3024</rubric>
+    <district>5713</district>
+    <title>Skip delivery and rubble collection from houses and flats</title>
+    <description>Μετά από σπάσιμο πλακιδίων, αλλαγή κουζίνας ή ανακαίνιση μπάνιου, τα μπάζα μένουν στην αυλή ή στο μπαλκόνι και εμποδίζουν τη συνέχεια.
+
+Τι περιλαμβάνει:
+- παράδοση κοντέινερ σε σημείο που επιτρέπει η πρόσβαση,
+- φόρτωση των μπαζών από συνεργείο, και από ορόφους χωρίς ανελκυστήρα όπου χρειάζεται,
+- παραλαβή του κοντέινερ και μεταφορά σε χώρο διάθεσης αποβλήτων κατασκευών.
+
+Αφορά μόνο υλικά που υπάρχουν ήδη, όχι κατεδάφιση κτισμάτων. Αν το κοντέινερ πρέπει να σταθεί σε δημόσιο δρόμο, η άδεια κανονίζεται χωριστά. Αμίαντος, χημικά και οικιακά απορρίμματα δεν παραλαμβάνονται.
+
+Στείλτε φωτογραφία των μπαζών και του σημείου όπου μπορεί να σταθεί το κοντέινερ μέσω της συνομιλίας.
+
+Ορισμένες φωτογραφίες είναι ενδεικτικές εικόνες από τεχνητή νοημοσύνη.
+
+ENGLISH
+
+After breaking out tiles, changing a kitchen or renovating a bathroom, the rubble stays in the yard or on the balcony and blocks the next step.
+
+What is included:
+- delivering a skip to a spot the access allows,
+- loading the rubble by a crew, including from upper floors without a lift where needed,
+- collecting the skip and taking it to a construction-waste disposal site.
+
+This covers only material that is already there, not demolishing buildings. If the skip has to stand on a public road, the permit is arranged separately. Asbestos, chemicals and household waste are not accepted.
+
+Send a photo of the rubble and of where the skip can stand through the chat.
+
+Some photos are AI-generated illustrations.</description>
+    <price>375.00</price>
+    <negotiable_price>1</negotiable_price>
+    <exchange>0</exchange>
+    <phone_hide>0</phone_hide>
+    <chosen_phone>+35795553931</chosen_phone>
+    <whatsapp>+35795553931</whatsapp>
+    <disallow_chat>0</disallow_chat>
+    <images>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/rubble-removal-with-skip/pl_cover_4d659cc6e1ac.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/rubble-removal-with-skip/pl_cover_67040205ef2e.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/rubble-removal-with-skip/pl_cover_d16aaaae9e8d.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/rubble-removal-with-skip/pl_detail_10bdb814aaf9.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/rubble-removal-with-skip/pl_process_a90b29e012c5.jpg</list-item>
+    </images>
+    <attrs>
+      <language>10,20</language>
+    </attrs>
+    <geometry />
+  </list-item>
 </root>
