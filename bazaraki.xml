@@ -3285,4 +3285,57 @@ Some photos are AI-generated illustrations.</description>
     </attrs>
     <geometry />
   </list-item>
+<list-item>
+    <last_update>2026-11-22 22:00:00</last_update>
+    <external_id>ERAD-INTERIOR-DESIGN</external_id>
+    <status>active</status>
+    <rubric>2366</rubric>
+    <district>5713</district>
+    <title>Interior design concept for a flat or house, layout and materials</title>
+    <description>Θέλετε να αλλάξετε το σπίτι, αλλά έχετε δεκάδες εικόνες στο κινητό και καμία σίγουρη απόφαση για το τι ταιριάζει μαζί.
+
+Τι περιλαμβάνει:
+- συζήτηση για το πώς ζείτε μέσα στον χώρο και τι κρατάτε,
+- διάταξη των επίπλων και των περασμάτων,
+- πίνακας με υλικά και χρώματα, και διορθώσεις μετά τα σχόλιά σας.
+
+Τρισδιάστατες εικόνες, άδειες και οι ίδιες οι εργασίες δεν περιλαμβάνονται. Αλλαγές σε φέροντα στοιχεία τις εξετάζει πολιτικός μηχανικός. Στο τέλος έχετε ένα καθαρό αρχείο που το δίνετε σε όποιο συνεργείο θέλετε.
+
+Στείλτε κάτοψη ή φωτογραφίες των δωματίων μέσω της συνομιλίας.
+
+Οι φωτογραφίες είναι ενδεικτικές εικόνες από τεχνητή νοημοσύνη.
+
+ENGLISH
+
+You want to change your home, but you have dozens of pictures on your phone and no firm decision about what goes together.
+
+What is included:
+- a talk about how you live in the space and what you keep,
+- a layout of furniture and walkways,
+- a board of materials and colours, with corrections after your comments.
+
+Rendered views, permits and the works themselves are not included. Changes to load-bearing parts are examined by a civil engineer. At the end you have a clear file that you can give to any crew you like.
+
+Send a floor plan or photos of the rooms through the chat.
+
+The photos are AI-generated illustrations.</description>
+    <price>1040.00</price>
+    <negotiable_price>1</negotiable_price>
+    <exchange>0</exchange>
+    <phone_hide>0</phone_hide>
+    <chosen_phone>+35795553931</chosen_phone>
+    <whatsapp>+35795553931</whatsapp>
+    <disallow_chat>0</disallow_chat>
+    <images>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/interior-design-concept/pl_cover_363b8142427b.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/interior-design-concept/pl_cover_73e2f3dfc210.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/interior-design-concept/pl_context_a8a885716a31.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/interior-design-concept/pl_process_2f6973d5af30.jpg</list-item>
+      <list-item>https://raw.githubusercontent.com/alshatnaweconstruction-ctrl/alshatnawe.com/main/photos/interior-design-concept/pl_process_a7152a1295ad.jpg</list-item>
+    </images>
+    <attrs>
+      <language>10,20</language>
+    </attrs>
+    <geometry />
+  </list-item>
 </root>
